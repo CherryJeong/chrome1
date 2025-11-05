@@ -1,0 +1,94 @@
+/* Official Email - Gmail Content Styles */
+/* Gmail 페이지에서 인증 배지 스타일링 */
+
+.official-email-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4px;
+  position: relative;
+  vertical-align: middle;
+  cursor: help;
+}
+
+.official-email-badge svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+/* 툴팁 */
+.official-email-tooltip {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 10000;
+  pointer-events: none;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+
+.official-email-tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: rgba(0, 0, 0, 0.9);
+}
+
+.official-email-badge:hover .official-email-tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Gmail 이메일 목록에서의 배지 스타일 */
+td .official-email-badge,
+.yW .official-email-badge {
+  margin-left: 6px;
+}
+
+/* Gmail 이메일 상세보기에서의 배지 스타일 */
+.gE .official-email-badge,
+h3.iw .official-email-badge {
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* 애니메이션 효과 */
+.official-email-badge {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 반응형 조정 */
+@media (max-width: 768px) {
+  .official-email-badge svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .official-email-tooltip {
+    font-size: 11px;
+    padding: 5px 8px;
+  }
+}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Development files
+*.svg
+.DS_Store
+Thumbs.db
+
+# Chrome extension development
+*.pem
+*.crx
